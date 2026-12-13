@@ -823,8 +823,10 @@ window.addEventListener("scroll", () => {
 topBtn.addEventListener("click", () => {
   window.scrollTo({ top: 0, behavior: "smooth" });
 });
+document.querySelectorAll(".reveal").forEach(el => el.classList.add("show"));
 </script>
 
 </body>
   </html>
+
   
